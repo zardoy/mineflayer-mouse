@@ -26,7 +26,7 @@ export const activatableBlockWithoutItemPatterns = [
   // Beds
   /^.*bed$/,
   // Technical blocks
-  /^(command_block|jigsaw|structure_block|moving_piston)$/,
+  /^((chain_|repeating_)?command_block|jigsaw|structure_block|moving_piston)$/,
   // Plants and natural blocks
   /^(dragon_egg|flower_pot|sweet_berry_bush|cave_vines.*|.*candle.*)$/,
   // Misc
